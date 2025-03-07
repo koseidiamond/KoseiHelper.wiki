@@ -152,23 +152,24 @@ These are mechanics or features that can affect the game.
 A heavily modified version of Guneline **(coming soon!)**. Gives the player weapon that can interact with many entities.
 The Nemesis Gun can be customized through two triggers, Nemesis Gun Settings and Nemesis Gun Interactions.
 
-The following interactions are supported. Most of them can be disabled or changed:
+The following interactions are supported. These interactions can be customized:
 
-- Player dies when shooting themselves or when shooting at their own golden/silver berry.
+- The player can die when shooting themselves or when shooting at their own golden/silver berry.
 - Theo can be killed, be launched or do a small jump.
 - Enemies (Badeline bosses, Oshiro, [goombas](#goomba), seekers, and [plants](#plant)) can be killed/stunned.
 - Shields from feathers, [Mary](#mary), Dash blocks, Core blocks and [Custom Temple Cracked Blocks](#custom-temple-cracked-block) or Temple Cracked Bocks can be destroyed.
-- Spinners can shatter. Dust bunnies and blades/stars can be affected too.
+- Spinners can shatter (FrostHelper spinners are supported). Dust bunnies and blades/stars can be affected too.
 - Hearts/Summit gems can be collected.
-- Bumpers can bounce back the bullets.
+- Bumpers and springs can bounce back the bullets.
 - Collectables (keys, berries, gems) can be obtained.
 - Refills can be consumed.
-- Puffers explode.
+- Puffers can explode.
 - [Defrostable blocks](#defrostable-block) melt.
 - Falling blocks and [Falling platforms](#falling-platform/donut) can start falling.
 - Bullets can go through active dream blocks.
 - Kevins can be hit like with a dash.
-- Dash switches are pressed.
+- Dash switches can be pressed.
+- Bullets have a certain friction on water.
 
 # Obsolete
 
