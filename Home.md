@@ -157,11 +157,12 @@ The following interactions are supported. Most of them can be disabled or change
 - Player dies when shooting themselves or when shooting at their own golden/silver berry.
 - Theo can be killed, be launched or do a small jump.
 - Enemies (Badeline bosses, Oshiro, [goombas](#goomba), seekers, and [plants](#plant)) can be killed/stunned.
-- Shields from feathers, [Mary](#mary), Dash blocks, Core blocks and [Custom Temple Cracked Blocks](#custom-temple-cracked-block) can be destroyed.
+- Shields from feathers, [Mary](#mary), Dash blocks, Core blocks and [Custom Temple Cracked Blocks](#custom-temple-cracked-block) or Temple Cracked Bocks can be destroyed.
 - Spinners can shatter. Dust bunnies and blades/stars can be affected too.
 - Hearts/Summit gems can be collected.
 - Bumpers can bounce back the bullets.
-- Strawberries block bullets, and their seeds are collected.
+- Collectables (keys, berries, gems) can be obtained.
+- Refills can be consumed.
 - Puffers explode.
 - [Defrostable blocks](#defrostable-block) melt.
 - Falling blocks and [Falling platforms](#falling-platform/donut) can start falling.
