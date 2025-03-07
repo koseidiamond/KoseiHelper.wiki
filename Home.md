@@ -5,6 +5,8 @@
   * [Refills](#refills)
   * [Controllers](#controllers)
 * [Triggers](#triggers)
+* [Mechanics](#mechanics)
+  * [Nemesis Gun](#nemesis-gun)
 * [Obsolete](#obsolete)
 
 # Entities
@@ -25,7 +27,7 @@ This entity can move in a cycle, move when the player gets near, or jump when th
 The small plants (Black and Jumping) respond like normal Actors (which means they can be pushed by blocks or fall down).
 ### Custom Hahaha
 A group of sprites that wave towards a direction while playing a sound when a flag is true.
-### Mary Block
+### Mary
 Single-use flowers that launch the player with more or less strength depending on the mode. Compatible with Theo.
 ### Custom Seeker Statue
 Statues that can spawn a seeker when a condition is met (player distance or flags), with a few other custom options.
@@ -141,9 +143,35 @@ Detaches entities that follow the player like strawberries, keys, etc.
 ### Selfie Trigger
 Displays an image. Pretty similar to Memos.
 
+# Mechanics
+
+These are mechanics or features that can affect the game.
+
+### Nemesis Gun
+
+A heavily modified version of Guneline **(coming soon!)**. Gives the player weapon that can interact with many entities.
+The Nemesis Gun can be customized through two triggers, Nemesis Gun Settings and Nemesis Gun Interactions.
+
+The following interactions are supported. Most of them can be disabled or changed:
+
+- Player dies when shooting themselves or when shooting at their own golden/silver berry.
+- Theo can be killed, be launched or do a small jump.
+- Enemies (Badeline bosses, Oshiro, [goombas](#goomba), seekers, and [plants](#plant)) can be killed/stunned.
+- Shields from feathers, [Mary](#mary), Dash blocks, Core blocks and [Custom Temple Cracked Blocks](#custom-temple-cracked-block) can be destroyed.
+- Spinners can shatter. Dust bunnies and blades/stars can be affected too.
+- Hearts/Summit gems can be collected.
+- Bumpers can bounce back the bullets.
+- Strawberries block bullets, and their seeds are collected.
+- Puffers explode.
+- [Defrostable blocks](#defrostable-block) melt.
+- Falling blocks and [Falling platforms](#falling-platform/donut) can start falling.
+- Bullets can go through active dream blocks.
+- Kevins can be hit like with a dash.
+- Dash switches are pressed.
+
 # Obsolete
 
-These mechanics have been made obsolete because they have been remade in a different helper. You can copy the plugins from the LoennPrivate folder into your Loenn folder to use them.
+These entities/triggers have been deprecated. You can copy the plugins from the LoennPrivate folder into your Loenn folder to use them.
 
 ### Trigger Spinner
 "Spinners" that appear only after the player touches them and leaves the hitbox.
