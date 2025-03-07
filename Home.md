@@ -149,7 +149,7 @@ These are mechanics or features that can affect the game.
 
 ### Nemesis Gun
 
-A heavily modified version of Guneline **(coming soon!)**. Gives the player weapon that can interact with many entities.
+A heavily modified version of Guneline **(coming soon!)**. Gives the player a weapon that can interact with many entities and, optionally, have some effects on the player (like consuming a dash or producing a backboost).
 The Nemesis Gun can be customized through two triggers, Nemesis Gun Settings and Nemesis Gun Interactions.
 
 The following interactions are supported. These interactions can be customized:
@@ -170,6 +170,8 @@ The following interactions are supported. These interactions can be customized:
 - Kevins can be hit like with a dash.
 - Dash switches can be pressed.
 - Bullets have a certain friction on water.
+- Touch switches (and Helping Hand's flag touch switches) can be turned on.
+- Birds go away when shot.
 
 # Obsolete
 
