@@ -3,7 +3,7 @@ This gun can be enabled by setting the flag `EnableNemesisGun`. It can be custom
 Additionally, the flag `KoseiHelper_playerIsShooting` will be true while there is a bullet on the screen.
 You can make your own custom weapons, and with some external tools, even swap them out.
 
-# SETTINGS
+# Settings
 
 The following features are available:
 
@@ -13,7 +13,7 @@ The following features are available:
 - The bullets have a customizable **lifetime** and **speed**. Both of them determine the maximum distance achieved before disappearing.
 - Using the gun can consume a **dash**, entirely replace the dash ability (regardless of inventory/variants), or synergize with dashes. A **custom keybind** is available under Mod Options > Kosei Helper.
 
-# INTERACTIONS
+# Interactions
 
 The following interactions are supported. These interactions can be customized or toggled off:
 
