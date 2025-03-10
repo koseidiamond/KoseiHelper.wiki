@@ -1,4 +1,4 @@
-The Nemesis gun is a heavily modified version of Guneline **(coming soon!)**. Gives the player a weapon that can interact with most vanilla entities (+ a few others) and, optionally, have some effects on the player (like consuming a dash or producing a backboost).
+The Nemesis gun is a heavily modified version of Guneline. Gives the player a weapon that can interact with most vanilla entities (+ a few others) and, optionally, have some effects on the player (like consuming a dash or producing a backboost).
 This gun can be enabled by setting the flag `EnableNemesisGun`. It can be customized through two triggers, Nemesis Gun Settings and Nemesis Gun Interactions.
 
 Additionally, the flag `KoseiHelper_playerIsShooting` will be true while there is a bullet on the screen.
@@ -39,4 +39,4 @@ The following interactions are supported. These interactions can be customized o
 - Bullets have a certain friction on water.
 - Touch switches (and Helping Hand's flag touch switches) can be turned on.
 - Birds go away when shot.
-- Certain deco entities, like flutterbirds or doors, can react too.
+- Certain deco entities (like doors) can react too.
