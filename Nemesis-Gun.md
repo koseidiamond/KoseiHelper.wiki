@@ -40,3 +40,9 @@ The following interactions are supported. These interactions can be customized o
 - Touch switches (and Helping Hand's flag touch switches) can be turned on.
 - Birds go away when shot.
 - Certain deco entities (like doors) can react too.
+
+# Weapon picker
+
+Is the menu too overwhelming, or are you having trouble finding a weapon that feels good to use? Use the [Weapon Picker](https://koseidiamond.github.io/KoseiHelper/) to choose between several presets!
+
+You can directly copy a trigger from that page, then Ctrl+V in Lönn to paste your preset!
