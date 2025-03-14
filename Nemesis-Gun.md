@@ -34,7 +34,7 @@ The following interactions are supported. These interactions can be customized o
 - [Defrostable blocks](#defrostable-block) melt.
 - Falling blocks and [Falling platforms](#falling-platform/donut) can start falling.
 - Bullets can go through active dream blocks or shatter them.
-- Kevins can be hit like with a dash.
+- Swap blocks can be individually moved.
 - Dash switches can be pressed.
 - Bullets have a certain friction on water.
 - Touch switches (and Helping Hand's flag touch switches) can be turned on.
