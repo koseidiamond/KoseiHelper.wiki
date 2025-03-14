@@ -4,7 +4,7 @@ This gun can be enabled by setting the flag `EnableNemesisGun`. It can be custom
 Additionally, the flag `KoseiHelper_playerIsShooting` will be true while there is a bullet on the screen.
 You can make your own custom weapons, and with some external tools (like setting a flag on button press), even swap them out.
 
-_Fun fact! You can shoot any entities by combining the gun with an [Entity Spawner](#entity-spawners) and an Attach Container from Eevee Helper._
+_Fun fact! You can shoot any entities by combining the gun with an [Entity Spawner](#entity-spawners) and an Attach Container from Eevee Helper (example in the [Weapon picker](#weapon-picker) below)._
 
 # Settings
 
@@ -40,6 +40,7 @@ The following interactions are supported. These interactions can be customized o
 - Touch switches (and Helping Hand's flag touch switches) can be turned on.
 - Birds go away when shot.
 - Certain deco entities (like doors) can react too.
+- Optionally, bullets can collide with platform entities (like clouds) or sideways/upside down jumpthroughs from Helping Hand.
 
 # Weapon picker
 
