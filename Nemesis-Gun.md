@@ -22,6 +22,7 @@ The following interactions are supported. These interactions can be customized o
 
 - The player can die when shooting themselves or when shooting at their own golden/silver berry.
 - Theo can be killed, be bounced or do a tiny jump.
+- Jellyfishes can be killed, bounced or "thrown".
 - Badeline orbs can attract the player when shot.
 - Enemies (Badeline bosses, Oshiro, [goombas](#goomba), seekers, and [plants](#plant)) can be killed/stunned.
 - Shields from feathers, [Mary](#mary), Dash blocks, Core blocks and [Custom Temple Cracked Blocks](#custom-temple-cracked-block) or Temple Cracked Bocks can be destroyed.
