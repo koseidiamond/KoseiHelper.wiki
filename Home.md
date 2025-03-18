@@ -91,6 +91,8 @@ Refill that increases or decreases the counter `KoseiHelper_CounterRefill` when 
 
 ### Debug Map Controller
 Allows you to customize the Debug Map. It has color options for most things, the ability to hide keys/berries/spawns, remove the red blink, or prevent the players from using it based on a flag.
+### Dash Limiter Controller
+Controller that limits the amount of dashes/demodashes that you can do per room. If you run out of dashes, you die. It can display the dashes left with indicators.
 ### Counter/Slider Bar Controller
 Displays a customizable UI bar that shows the value of a counter/slider (integer/float) between 0 and a max value. This bar can render with the chosen color or with a custom image.
 ### Flag/Counter Refill Controller
