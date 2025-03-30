@@ -23,6 +23,8 @@ This entity can follow the player horizontally or move in a fixed direction. Kil
 ### Plant
 This entity can move in a cycle, move when the player gets near, or jump when the player is above, and works in all 4 directions. Optionally, it can also shoot. The bullets can melt Defrostable Blocks.
 The small plants (Black and Jumping) respond like normal Actors (which means they can be pushed by blocks or fall down).
+### Custom Wire
+Lines that can have different colors, thickness and optionally move with wind.
 ### Custom Hahaha
 A group of sprites that wave towards a direction while playing a sound when a flag is true.
 ### Mary
@@ -142,6 +144,10 @@ Allows to change the Map/Room metadata. Most changes only have effect once the r
 Detaches entities that follow the player like strawberries, keys, etc.
 ### Selfie Trigger
 Displays an image. Pretty similar to Memos.
+# Restart Game Trigger
+Please don't use this unless you really want to annoy players.
+# Set Window Size Trigger
+It can fade from a direction and adjust the size of the game screen accordingly, or set it to fullscreen.
 
 # Obsolete
 
