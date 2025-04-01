@@ -28,7 +28,7 @@ Lines that can have different colors, thickness and optionally move with wind.
 ### Custom Hahaha
 A group of sprites that wave towards a direction while playing a sound when a flag is true.
 ### Mary
-Single-use flowers that launch the player with more or less strength depending on the mode. Compatible with Theo.
+Single-use flowers that launch the player with more or less strength depending on the mode. Compatible with Theo. They can also bubble the player back, slow time, or make the player bald.
 ### Custom Seeker Statue
 Statues that can spawn a seeker when a condition is met (player distance or flags), with a few other custom options.
 ### Custom Trapdoor
