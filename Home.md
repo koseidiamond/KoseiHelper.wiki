@@ -16,6 +16,8 @@ All entities that don't provide direct sprite/texture fields are customizable th
 Allows you to display a custom shape/text/image on debug/hitboxes. Install CelesteTAS to be able to see debug/hitboxes.
 ### Flag Fake Berry
 Similar to Troll Berries, these can set a flag upon "collection" and can reappear instantly or on room reload.
+### Custom Cobweb
+Draws multiple lines like cobwebs. Supports colors, depth, thickness, wobbliness customization options and is not automatically deleted when it's not attached to a solid.
 ### Reskinnable Parallax Debris
 The Foreground Debris from vanilla but as a more general and customizable image that can move in sines or rotate over itself.
 ### Goomba
@@ -144,10 +146,12 @@ Allows to change the Map/Room metadata. Most changes only have effect once the r
 Detaches entities that follow the player like strawberries, keys, etc.
 ### Selfie Trigger
 Displays an image. Pretty similar to Memos.
-# Restart Game Trigger
+### Restart Game Trigger
 Please don't use this unless you really want to annoy players.
-# Set Window Size Trigger
+### Set Window Size Trigger
 It can fade from a direction and adjust the size of the game screen accordingly, or set it to fullscreen.
+### Reverse Depths Trigger
+It can reverse the depth of all entities including decals (e.g. a spinner would be 8500 instead of -8500), tiles (like White Blocks) or stylegrounds (their order).
 
 # Obsolete
 
