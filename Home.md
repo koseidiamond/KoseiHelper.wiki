@@ -26,7 +26,7 @@ This entity can follow the player horizontally or move in a fixed direction. Kil
 This entity can move in a cycle, move when the player gets near, or jump when the player is above, and works in all 4 directions. Optionally, it can also shoot. The bullets can melt Defrostable Blocks.
 The small plants (Black and Jumping) respond like normal Actors (which means they can be pushed by blocks or fall down).
 ### Custom Wire
-Lines that can have different colors, thickness and optionally move with wind.
+Lines that can have different colors, thickness, wobbliness and optionally move with wind. Can be made visible/invisible with a flag.
 ### Custom Hahaha
 A group of sprites that wave towards a direction while playing a sound when a flag is true.
 ### Mary
@@ -75,7 +75,7 @@ Oshiro/ghost doors that are slightly bouncy but have more options (mainly visual
 ### Custom Temple Cracked Block
 The red blocks in chapter 5 that can be broken by seekers, but allowing custom visuals (debris, texture and tint), sounds, and health (requiring x number of hits to be destroyed).
 ### Shatter Block
-Ported from Strawberry Jam (Fractured Iridescence). These blocks can be destroyed if the player has enough speed.
+Ported from Strawberry Jam (Fractured Iridescence), with some new extra options. These blocks can be destroyed if the player has enough speed.
 ### Custom Golden Block
 A customizable block that appears if the player enters the room while carrying a golden berry (or any berry, or a key).
 
@@ -115,7 +115,7 @@ A silly controller that makes the player to take short naps every certain interv
 ### Entity Spawners
 The **Entity Spawner Controllers** allow you to spawn different types of entities on a certain position when a condition is met. They are highly customizable.
 - You can specify the position where the entity will spawn. This position can be relative to the player (always left/right), adjusting to the facing or not (in front of/behind), or always in a fixed position. Noded entities (like swap blocks) also support these settings for the node.
-- The following **entities** can be spawned: Puffers, Clouds, Badeline orbs, Fake hearts, Dream blocks, Boosters, Bumpers, Ice/Lava barriers, Dash blocks, Core blocks, Falling blocks, Feathers, Ice/Fireballs, Moving blocks, Refills, Seekers, Swap blocks, Zip movers, Crumble platforms, Glass blocks, Starjump blocks, Jump throughs, Floaty blocks, Kevins and Decals.
+- The following **entities** can be spawned: Puffers, Clouds, Badeline orbs, Fake hearts, Dream blocks, Boosters, Bumpers, Ice/Lava barriers, Dash blocks, Core blocks, Falling blocks, Feathers, Ice/Fireballs, Moving blocks, Refills, Seekers, Swap blocks, Zip movers, Crumble platforms, Glass blocks, Starjump blocks, Jump throughs, Floaty blocks, Kevins, Water, Berries and Decals.
 You can also "spawn" (set to true) new flags that follow the naming `koseiFlagN` where `N` is a number that increases each time it's "spawned" (koseiFlag9, koseiFlag10, and so on), starting at `koseiFlag1`. Same for Counters, which go by the name `koseiCounterN`.
 Advanced tip: You can use a Flag/Counter Spawner with a reasonable cycle as a main controller for cycling between multiple spawners.
 - You can specify a **flag** that needs a specific value (true/false) before the Spawner has effect.
@@ -139,7 +139,7 @@ It forces the player to have a **hiccup** (like a minijump) when they enter/exit
 ### OOB Trigger
 The trigger variant of Bounded Refills. Allows the player to explore the physical space of others without transitioning, or be bounded (transition) to a certain screen.
 ### Kill If Not Grounded Trigger
-If the player enters the trigger and they are not on the ground (or optionally, climbing), they will die.
+If the player enters the trigger and they are not on the ground (or optionally, climbing), they will die. Also works in the opposite case (only while grounded).
 ### Metadata Trigger
 Allows to change the Map/Room metadata. Most changes only have effect once the room reloads (read the tooltips).
 ### Detach Follower Trigger
