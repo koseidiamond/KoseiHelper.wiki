@@ -16,6 +16,8 @@ All entities that don't provide direct sprite/texture fields are customizable th
 Allows you to display a custom shape/text/image on debug/hitboxes. Install CelesteTAS to be able to see debug/hitboxes.
 ### Flag Fake Berry
 Similar to Troll Berries, these can set a flag upon "collection" and can reappear instantly or on room reload.
+### Special Flutterbird
+Highly customizable flutterbirds that can spawn other flutterbirds or be used as gameplay elements (they can shoot, chase and kill you, bounce you or give coyote frames). Unlike vanilla flutterbirds, these are Actors, which means they have actual physics.
 ### Custom Cobweb
 Draws multiple lines like cobwebs. Supports colors, depth, thickness, wobbliness customization options and is not automatically deleted when it's not attached to a solid.
 ### Reskinnable Parallax Debris
@@ -93,6 +95,8 @@ Refill that increases or decreases the counter `KoseiHelper_CounterRefill` when 
 
 # Controllers
 
+### Evil Holdable Controller
+Any holdables in the room will kill you after being holded for a certain time, or drain your stamina/dash, or optionally be auto-dropped if you run out of stamina.
 ### Debug Map Controller
 Allows you to customize the Debug Map. It has color options for most things, the ability to hide keys/berries/spawns, remove the red blink, or prevent the players from using it based on a flag.
 ### Dash Limiter Controller
