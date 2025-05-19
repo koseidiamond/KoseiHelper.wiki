@@ -17,13 +17,13 @@ Allows you to display a custom shape/text/image on debug/hitboxes. Install Celes
 ### Flag Fake Berry
 Similar to Troll Berries, these can set a flag upon "collection" and can reappear instantly or on room reload.
 ### Special Flutterbird
-Highly customizable flutterbirds that can spawn other flutterbirds or be used as gameplay elements (they can shoot, chase and kill you, bounce you or give coyote frames). Unlike vanilla flutterbirds, these are Actors, which means they have actual physics.
+Highly customizable flutterbirds that can spawn other flutterbirds or be used as gameplay elements (they can shoot, chase and kill you, bounce you, give coyote frames or explode). Unlike vanilla flutterbirds, these are Actors, which means they have actual physics and can be squished. They can also set a flag when flying away.
 ### Custom Cobweb
 Draws multiple lines like cobwebs. Supports colors, depth, thickness, wobbliness customization options and is not automatically deleted when it's not attached to a solid.
 ### Reskinnable Parallax Debris
 The Foreground Debris from vanilla but as a more general and customizable image that can move in sines or rotate over itself.
 ### Goomba
-This entity can follow the player horizontally or move in a fixed direction. Kills on contact, and can optionally be bounced on. It has several customizable options, including spawning mini versions each x seconds, flying away like strawberries, or be winged. They can also interact with springs.
+This entity can follow the player horizontally or move in a fixed direction. Kills on contact, and can optionally be bounced on. It has several customizable options, including spawning mini versions each x seconds, flying away like strawberries, or be winged. They can also interact with springs. Reskinnable. Can set a flag when killed.
 ### Plant
 This entity can move in a cycle, move when the player gets near, or jump when the player is above, and works in all 4 directions. Optionally, it can also shoot. The bullets can melt Defrostable Blocks.
 The small plants (Black and Jumping) respond like normal Actors (which means they can be pushed by blocks or fall down).
@@ -95,6 +95,22 @@ Refill that increases or decreases the counter `KoseiHelper_CounterRefill` when 
 
 # Controllers
 
+### Game Data Controller
+Automatically detects the following game variables and updates them as a flag (boolean), counter (integer) or slider (float):
+- Bloom level and Darkness level
+- Carrying a golden, or started the map from a golden death
+- Dash attack, demo dashing
+- Ducking, on ground, on safe ground, facing direction
+- Number of deaths, if just respawned
+- Transitioning between rooms
+- Wall slide timer, Feather timer, glider boost timer
+- Horizontal wind level
+- Player state and stamina
+- Currently being launched (puffer)
+- Times jumped/dashed
+- Speed (X/Y), forceMoveX
+- World Position (X/Y)
+
 ### Evil Holdable Controller
 Any holdables in the room will kill you after being holded for a certain time, or drain your stamina/dash, or optionally be auto-dropped if you run out of stamina.
 ### Debug Map Controller
@@ -156,6 +172,10 @@ Please don't use this unless you really want to annoy players.
 It can fade from a direction and adjust the size of the game screen accordingly, or set it to fullscreen.
 ### Reverse Depths Trigger
 It can reverse the depth of all entities including decals (e.g. a spinner would be 8500 instead of -8500), tiles (like White Blocks) or stylegrounds (their order).
+### Slider Fade Trigger
+Allows fading the value of a slider (float) from a value A to a value B depending on the position of the player.
+### Replace Speed With Stored Speed Trigger
+The first time the player enters the trigger, the speed will be stored. When entering again, the current speed will be replaced by the previously stored speed. Has an option to permanently store the first speed or updating every time it is entered, storing the direction or not, or adding both speeds instead of replacing it.
 
 # Obsolete
 
