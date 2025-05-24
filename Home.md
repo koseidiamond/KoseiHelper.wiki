@@ -95,6 +95,9 @@ Refill that increases or decreases the counter `KoseiHelper_CounterRefill` when 
 
 # Controllers
 
+### FCS (Flag Counter Slider) Translator
+Global manager that automatically translates one variable into another, with options to reverse values or multiply them by a factor.
+
 ### Game Data Controller
 Automatically detects the following game variables and updates them as a flag (boolean), counter (integer) or slider (float):
 - Bloom level and Darkness level
@@ -110,6 +113,7 @@ Automatically detects the following game variables and updates them as a flag (b
 - Times jumped/dashed
 - Speed (X/Y), forceMoveX
 - World Position (X/Y)
+- Anxiety and TimeRate levels
 
 ### Evil Holdable Controller
 Any holdables in the room will kill you after being holded for a certain time, or drain your stamina/dash, or optionally be auto-dropped if you run out of stamina.
@@ -165,7 +169,7 @@ Allows to change the Map/Room metadata. Most changes only have effect once the r
 ### Detach Follower Trigger
 Detaches entities that follow the player like strawberries, keys, etc.
 ### Selfie Trigger
-Displays an image. Pretty similar to Memos.
+Displays an image. Pretty similar to Memos but relative to portraits and goes away with one button press. Can be interacted.
 ### Restart Game Trigger
 Please don't use this unless you really want to annoy players.
 ### Set Window Size Trigger
@@ -176,6 +180,9 @@ It can reverse the depth of all entities including decals (e.g. a spinner would 
 Allows fading the value of a slider (float) from a value A to a value B depending on the position of the player.
 ### Replace Speed With Stored Speed Trigger
 The first time the player enters the trigger, the speed will be stored. When entering again, the current speed will be replaced by the previously stored speed. Has an option to permanently store the first speed or updating every time it is entered, storing the direction or not, or adding both speeds instead of replacing it.
+### Styleground Modifier Trigger
+Allows modification of a specific field of a parallax styleground (or group of stylegrounds) or link the value of the field to a Flag/Counter/Slider.
+Pair it with the Game Data Controller to make stylegrounds to be more transparent depending on your speed, be slowly tinted into a certain color, follow the player, face the same direction as you, etc.
 
 # Obsolete
 
