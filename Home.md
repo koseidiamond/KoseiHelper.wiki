@@ -115,6 +115,10 @@ Automatically detects the following game variables and updates them as a flag (b
 - World Position (X/Y)
 - Anxiety and TimeRate levels
 
+### Set Flag On Berry Collection Controller
+This controller sets a flag to the specified state when a berry of a certain type, or any type (golden/silver/red/winged/ghost/moon) is collected.
+Additionally, it keeps track of the amount of berries collected in the current map.
+
 ### Evil Holdable Controller
 Any holdables in the room will kill you after being holded for a certain time, or drain your stamina/dash, or optionally be auto-dropped if you run out of stamina.
 ### Debug Map Controller
