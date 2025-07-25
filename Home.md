@@ -79,7 +79,7 @@ The red blocks in chapter 5 that can be broken by seekers, but allowing custom v
 ### Shatter Block
 Ported from Strawberry Jam (Fractured Iridescence), with some new extra options. These blocks can be destroyed if the player has enough speed.
 ### Custom Golden Block
-A customizable block that appears if the player enters the room while carrying a golden berry (or any berry, or a key).
+A customizable block that appears if the player enters the room while carrying a golden berry (or any berry, or a key, or even a flag).
 
 ## Refills
 
@@ -96,7 +96,7 @@ Refill that increases or decreases the counter `KoseiHelper_CounterRefill` when 
 # Controllers
 
 ### FCS (Flag Counter Slider) Translator
-Global manager that automatically translates one variable into another, with options to reverse values or multiply them by a factor.
+Global manager that automatically translates one variable into another, with options to reverse values or multiply them by a factor. It can also transform a series of flags into a single counter/slider (or a counter/slider into a flag + its value) by using a suffix.
 
 ### Game Data Controller
 Automatically detects the following game variables and updates them as a flag (boolean), counter (integer) or slider (float):
@@ -143,7 +143,7 @@ A silly controller that makes the player to take short naps every certain interv
 ### Entity Spawners
 The **Entity Spawner Controllers** allow you to spawn different types of entities on a certain position when a condition is met. They are highly customizable.
 - You can specify the position where the entity will spawn. This position can be relative to the player (always left/right), adjusting to the facing or not (in front of/behind), or always in a fixed position. Noded entities (like swap blocks) also support these settings for the node (nodes can be disabled for custom entities).
-- The following **entities** can be spawned: Puffers, Clouds, Badeline orbs, Fake hearts, Dream blocks, Boosters, Bumpers, Ice/Lava barriers, Dash blocks, Core blocks, Falling blocks, Feathers, Ice/Fireballs, Moving blocks, Refills, Seekers, Swap blocks, Zip movers, Crumble platforms, Glass blocks, Starjump blocks, Jump throughs, Floaty blocks, Kevins, Water, Berries and Decals.
+- The following **entities** have preset options: Puffers, Clouds, Badeline orbs, Fake hearts, Dream blocks, Boosters, Bumpers, Ice/Lava barriers, Dash blocks, Core blocks, Falling blocks, Feathers, Ice/Fireballs, Moving blocks, Refills, Seekers, Swap blocks, Zip movers, Crumble platforms, Glass blocks, Starjump blocks, Jump throughs, Floaty blocks, Kevins, Water, Spinners, Springs, Berries and Decals. Player Spawns are supported, even if they're not an entity.
 You can also "spawn" (set to true) new flags that follow the naming `koseiFlagN` where `N` is a number that increases each time it's "spawned" (koseiFlag9, koseiFlag10, and so on), starting at `koseiFlag1`. Same for Counters, which go by the name `koseiCounterN`.
 Advanced tip: You can use a Flag/Counter Spawner with a reasonable cycle as a main controller for cycling between multiple spawners.
 - You can specify a **flag** that needs a specific value (true/false) before the Spawner has effect.
@@ -154,12 +154,18 @@ Advanced tip: You can use a Flag/Counter Spawner with a reasonable cycle as a ma
 - Optionally, spawning an entity can **spend** one **dash or** all of your **stamina**.
 - Each entity has its own **settings**, similar to vanilla. Since they were adjusted manually, a few of them may have slight differences (Badeline orbs are single use and will always fly upwards. Dash blocks don't give the usual 3 freeze frames. Boosters and swap blocks don't render their usual outlines/bg respectively).
 - You can combine multiple spawners with different settings each in the same room.
-- For Custom Entities: Only the ones with EntityData are supported. You can specify key-value pairs but if you leave some empty, the default values will be used instead (for example, not specifying a `winged`, `false` attribute for a `Celeste.Strawberry` will fall to the default value, `false`). You can use ILSpy or Mapping Utils to see the code (more specifically the constructor) of an entity, but when in doubt, you can try to input the names that you see on the Lönn plugin.
+- For Custom/Modded Entities: Only the ones with EntityData are supported. You can specify key-value pairs but if you leave some empty, the default values will be used instead (for example, not specifying a `winged`, `false` attribute for a `Celeste.Strawberry` will fall to the default value, `false`). You can use ILSpy or Mapping Utils to see the code (more specifically the constructor) of an entity, but when in doubt, you can try to input the names that you see on the Lönn plugin.
+- Additionally, they update session sliders (aka floats), one for the cooldown of each Spawner, and another one for the last entity spawned of a certain type. It is recommended to use Mapping Utils to check their names if you need to use these.
 ### Climbjump Controller
 Modifies the climbjump and wallboosting mechanics so they are more customizable, including stamina management, visuals, speed, and leniency.
 
 # Triggers
 
+### Swap Tileset Trigger
+Allows converting one fg/bg tileset type into a different one. It can also play a flash effect and a sound.
+It affects the entire room, even after death. Tilesets will go back to normal after reloading the map (Save and Quit, F5...).
+### Create Spawn Point Trigger
+Creates a new spawn point and immediately sets it. This spawn is created at the player position when the trigger was activated (e.g. when entering it). These special spawn points don't appear on debug map, but are saved even after reloading the map/game.
 ### Force Throw Trigger
 It forces the player to immediately throw the holdable, even before the grabbing animation finishes.
 ### Force Hiccup Trigger
@@ -190,10 +196,21 @@ Pair it with the Game Data Controller to make stylegrounds to be more transparen
 
 # Obsolete
 
-These entities/triggers have been deprecated. You can copy the plugins from the LoennPrivate folder into your Loenn folder to use them.
+These entities/triggers have been deprecated.
 
 ### Trigger Spinner
 "Spinners" that appear only after the player touches them and leaves the hitbox.
 They have the vanilla colors and can be attached to solids.
 *Note: FrostHelper spinners have a similar feature.
+*Plugin unavailable. You can copy it from the LoennPrivate folder into your Loenn folder if you really need to use it.
 
+### Debug Map Controller
+This controller allows general customization of the debug map, like the grid lines or parts of rooms (like player spawns). Only one set of rooms can be specified, and only one of these controllers can be placed per map.
+It is required to place one of these to render Debug Map Shapes (you can specify an invalid room name if you only want that feature).
+Note that this entity must be loaded, so you should place it in the intro room or a global room.
+Warning: Not compatible with GameHelper debug entities. It is recommended to use those instead, unless you need a very specific feature.
+
+### Debug Map Shape
+Displays customizable shapes (circles, rectangles, images or text).
+Supports animated images and HD images, etc.
+Warning: Not compatible with GameHelper debug entities. It is recommended to use those instead, unless you need a very specific feature.
