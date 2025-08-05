@@ -156,6 +156,7 @@ Advanced tip: You can use a Flag/Counter Spawner with a reasonable cycle as a ma
 - You can combine multiple spawners with different settings each in the same room.
 - For Custom/Modded Entities: Only the ones with EntityData are supported. You can specify key-value pairs but if you leave some empty, the default values will be used instead (for example, not specifying a `winged`, `false` attribute for a `Celeste.Strawberry` will fall to the default value, `false`). You can use ILSpy or Mapping Utils to see the code (more specifically the constructor) of an entity, but when in doubt, you can try to input the names that you see on the Lönn plugin.
 - Additionally, they update session sliders (aka floats), one for the cooldown of each Spawner, and another one for the last entity spawned of a certain type. It is recommended to use Mapping Utils to check their names if you need to use these.
+- They also come with a **Mouse Mode**, which appears after setting the Spawn Condition to Left/Right click, and allows you to spawn a specific entity (or any entities from a customizable list) at the mouse position. Optionally, entities can also be dragged around the screen.
 ### Climbjump Controller
 Modifies the climbjump and wallboosting mechanics so they are more customizable, including stamina management, visuals, speed, and leniency.
 
@@ -196,18 +197,18 @@ Pair it with the Game Data Controller to make stylegrounds to be more transparen
 
 # Obsolete
 
-These entities/triggers have been deprecated.
+These entities/triggers have been deprecated and their plugins are unavailable. You can copy them from the LoennPrivate folder into your Loenn folder if you really need to use them.
 
 ### Trigger Spinner
 "Spinners" that appear only after the player touches them and leaves the hitbox.
 They have the vanilla colors and can be attached to solids.
 *Note: FrostHelper spinners have a similar feature.
-*Plugin unavailable. You can copy it from the LoennPrivate folder into your Loenn folder if you really need to use it.
+
 
 ### Debug Map Controller
 This controller allows general customization of the debug map, like the grid lines or parts of rooms (like player spawns). Only one set of rooms can be specified, and only one of these controllers can be placed per map.
 It is required to place one of these to render Debug Map Shapes (you can specify an invalid room name if you only want that feature).
-Note that this entity must be loaded, so you should place it in the intro room or a global room.
+Note that this entity must be loaded, so you should probably place it in the intro room or a global room.
 Warning: Not compatible with GameHelper debug entities. It is recommended to use those instead, unless you need a very specific feature.
 
 ### Debug Map Shape
