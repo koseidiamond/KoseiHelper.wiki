@@ -22,7 +22,7 @@ The following interactions are supported. These interactions can be customized o
 
 - The player can die when shooting themselves or when shooting at their own golden/silver berry.
 - Theo can be killed, be bounced or do a tiny jump.
-- Jellyfishes can be killed, bounced or "thrown".
+- Jellyfishes can be killed, bounced or "thrown". If they are floating ("bubble") they will stop doing so.
 - Badeline orbs can attract the player when shot.
 - Enemies (Badeline bosses, Oshiro, [goombas](#goomba), seekers, and [plants](#plant)) can be killed/stunned.
 - Shields from feathers, [Mary](#mary), Dash blocks, Core blocks and [Custom Temple Cracked Blocks](#custom-temple-cracked-block) or Temple Cracked Bocks can be destroyed.
@@ -40,6 +40,8 @@ The following interactions are supported. These interactions can be customized o
 - Bullets have a certain friction on water.
 - Touch switches (and Helping Hand's flag touch switches) can be turned on.
 - Birds go away when shot.
+- Moving Blocks can be activated if they are not moving already.
+- Kevins can be activated in the corresponding direction.
 - Certain deco entities (like doors) can react too.
 - Optionally, bullets can collide with platform entities (like clouds) or sideways/upside down jumpthroughs from Helping Hand.
 
