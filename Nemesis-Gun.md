@@ -4,6 +4,8 @@ This gun can be enabled by setting the flag `EnableNemesisGun`. It can be custom
 Additionally, the flag `KoseiHelper_playerIsShooting` will be true while there is a bullet on the screen.
 You can make your own custom weapons, and with some external tools (like setting a flag on button press), even swap them out.
 
+**Important:** While players can have their own settings and play with the gun in any vanilla or modded maps, some individual maps can override the settings with their own triggers. Settings can also be reset to the default ones from the Overworld menu.
+
 _Fun fact! You can shoot any entities by combining the gun with an [Entity Spawner](#entity-spawners) and an Attach Container from Eevee Helper (example in the [Weapon picker](#weapon-picker) below)._
 
 # Settings
