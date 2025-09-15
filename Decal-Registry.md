@@ -1,8 +1,12 @@
-# Important note: these are private attributes for now. Please wait a bit until the helper is updated to use them.
-
+# Table of contents
+* [Introduction](#How_to_use)
+* [Kill](#Kill)
+* [Moving](#Moving)
+* [Trail](#Trail)
 
 > [!TIP]
 **If you aren't familiar with decal registry, please refer to the wiki page [here](https://github.com/EverestAPI/Resources/wiki/Decal-Registry)**.
+
 
 ### How to use
 
