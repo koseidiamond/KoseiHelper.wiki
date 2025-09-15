@@ -34,29 +34,6 @@ Creates a hitbox that kills the player upon contact.
   </pre>
 </details>
 
-## Fractal (koseihelper.fractal)
-
-Generates multiple children around the parent, creating different geometric shapes in the form of a [fractal](https://en.wikipedia.org/wiki/Fractal).
-
-**Variables:**
-
-* `depth` - How many recursive layers of children should be spawned. **Default value**: 1.
-* `scaleFactor` - The multiplier applied to each child's size relative to its parent. For example, 0.5 halves the scale with each layer. **Default value**: 0.5.
-* `angle` - The angle step (in degrees) between each child, around the parent. Used to distribute children in certain patterns. **Default value**: 90.
-* `offsetX` and `offsetY` - The offset for each child relative to its parent, before rotation. Controls the distance from the parent. **Default value**: 12, 0.
-* `childCount` - How many children each parent can have. **Default value**: 8.
-* `randomizeRotation` - Whether each child should inherit the parent's rotation or have a randomized rotation. **Default value**: false.
-
-<details>
-  <summary>Examples</summary>
-  <pre>
-
-  <koseihelper.fractal depth="3" scaleFactor="0.75"/>
-  <koseihelper.fractal depth="5" randomizeRotation="true" childCount="10"/>
-  <koseihelper.fractal depth="6" angle="30" offsetY="12" childCount="1"/>
-  </pre>
-</details>
-
 ## Moving (koseihelper.moving)
 
 Moves the position of the decal, linearly or with wind, and optionally colliding with solids.
@@ -75,5 +52,24 @@ Moves the position of the decal, linearly or with wind, and optionally colliding
   <koseihelper.moving ySpeed="1"/>
   <koseihelper.moving xSpeed="1" moveWithWind="true"/>
   <koseihelper.moving ySpeed="-1" collideWithSolids="true" width="16" height="16" offsetX="-8" offsetY="-8"/>
+  </pre>
+</details>
+
+## Trail (koseihelper.trail)
+
+Creates a trail similar to the player's trail when dashing. Useful for decals that move (e.g. koseihelper.moving, staticMover, entity movers, etc).
+
+**Variables:**
+
+* `duration` - How long it takes for each trail image to completely disappear, in seconds. **Default value**: 0.5.
+* `spawnInterval` - How long between each trail image. Values that are too low might impact performance. It is recommended to consider moving speed while customizing this value. **Default value**: 0.1.
+* `color` - If the trail should be tinted with a specific color. Supports alphas. **Default value**: ffffff66 (white at 40% transparency).
+
+<details>
+  <summary>Examples</summary>
+  <pre>
+
+  <koseihelper.trail color="f94a4a"/>
+  <koseihelper.trail duration="0.75" spawnInterval="0.15" color="ffffff22"/>
   </pre>
 </details>
