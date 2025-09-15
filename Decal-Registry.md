@@ -8,9 +8,10 @@ In order to use these decal registry attributes, you need to have [Kosei Helper]
 Apart from that, they don't require anything to set up, and can be used like vanilla attributes.<br>
 Map editors can't detect custom decal registry attributes, so remember to manually add this helper as a dependency.
 
-### Attribute stacking
+### Attribute notes
 
 Most attributes can be used with others, and can be applied to a decal multiple times with different variables.<br>
+All attributes have a `flag` variable. They will only be active while the flag is true (or if no flag is specified).
 If you find an interaction that doesn't work, contact me *(@koseidiamond)* on Discord.
 
 # Decal Registry Attributes
