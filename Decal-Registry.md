@@ -2,7 +2,7 @@
 **If you aren't familiar with decal registry, please refer to the wiki page [here](https://github.com/EverestAPI/Resources/wiki/Decal-Registry)**.
 
 
-### How to use
+# How to use
 
 In order to use these decal registry attributes, you need to have [Kosei Helper](https://gamebanana.com/mods/556401) installed.<br>
 Apart from that, they don't require anything to set up, and can be used like vanilla attributes.<br>
