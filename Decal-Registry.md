@@ -1,9 +1,3 @@
-# Table of contents
-* [Introduction](#How_to_use)
-* [Kill](#Kill)
-* [Moving](#Moving)
-* [Trail](#Trail)
-
 > [!TIP]
 **If you aren't familiar with decal registry, please refer to the wiki page [here](https://github.com/EverestAPI/Resources/wiki/Decal-Registry)**.
 
