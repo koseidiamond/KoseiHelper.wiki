@@ -70,6 +70,7 @@ The Player Seeker, but more functional. Includes multiple customization options 
 Blocks of fixed size that can be broken from below (while not crouched or in a feather).
 They have an ice variant (with the Defrostable Block functionality combined) and a fortress variant (only breakable with red boosters/badeline launches or setting the flag `KoseiHelper_BreakFortressBrick`).
 Goombas on top will be killed if the block is hit (regardless of whether it is destroyed) and Theos on top will be bumped.
+Bricks can also optionally break when they are hit by a Crush block (Kevin block).
 ### Defrostable Block
 Ice blocks that melt when they come in contact with a bullet or if the Core Mode is hot.
 ### Oshiro Doors
@@ -131,7 +132,7 @@ Displays a customizable UI bar that shows the value of a counter/slider (integer
 Allows customization of the flags/counters and hair color that Flag/Counter Refills give.
 ### IRL Controller
 Sets flags depending on the time of the day, day and month. For example, if it's 17:01, November 18th, the flags `kosei_irlMinute01`, `kosei_irlHour17`, `kosei_irlDay18` and `kosei_irlMonth11` will be set. It also sets the flags `kosei_irlMorning`, `kosei_irlAfternoon` and `kosei_irlNight`.
-It also has an option to adapt the darkness of the room to the current hour. It also sets a flag with the OS name of the user and check if they have a GamePad connected. You can see the flags with Mapping Utils.
+It also has an option to adapt the darkness of the room to the current hour. It also sets a flag with the SaveData name of the player and check if they have a GamePad connected. You can see the flags with Mapping Utils.
 ### Custom Pause Controller
 Allows customization of the Pause Menu, disabling Retry, Save&Quit, disable pausing, killing player after pausing, or preventing the timer from running on rooms with the controller.
 ### Autoscroller Controller
@@ -140,7 +141,7 @@ If the speed is changed, the parts of the screen where the player is forced to s
 Multiple autoscrollers on the same room, inverted gravity or zoom out are not supported.
 ### Sleepy Controller
 A silly controller that makes the player to take short naps every certain intervals of time (random or fixed). While sleeping, the player will keep travelling in the same direction/speed they were moving before the nap.
-### Entity Spawners
+### Entity Spawners / Spawn Controller
 The **Entity Spawner Controllers** allow you to spawn different types of entities on a certain position when a condition is met. They are highly customizable.
 - You can specify the position where the entity will spawn. This position can be relative to the player (always left/right), adjusting to the facing or not (in front of/behind), or always in a fixed position. Noded entities (like swap blocks) also support these settings for the node (nodes can be disabled for custom entities).
 - The following **entities** have preset options: Puffers, Clouds, Badeline orbs, Fake hearts, Dream blocks, Boosters, Bumpers, Ice/Lava barriers, Dash blocks, Core blocks, Falling blocks, Feathers, Ice/Fireballs, Moving blocks, Refills, Seekers, Swap blocks, Zip movers, Crumble platforms, Glass blocks, Starjump blocks, Jump throughs, Floaty blocks, Kevins, Water, Spinners, Springs, Berries and Decals. Player Spawns are supported, even if they're not an entity.
@@ -157,6 +158,9 @@ Advanced tip: You can use a Flag/Counter Spawner with a reasonable cycle as a ma
 - For Custom/Modded Entities: Only the ones with EntityData are supported. You can specify key-value pairs but if you leave some empty, the default values will be used instead (for example, not specifying a `winged`, `false` attribute for a `Celeste.Strawberry` will fall to the default value, `false`). You can use ILSpy or Mapping Utils to see the code (more specifically the constructor) of an entity, but when in doubt, you can try to input the names that you see on the Lönn plugin.
 - Additionally, they update session sliders (aka floats), one for the cooldown of each Spawner, and another one for the last entity spawned of a certain type. It is recommended to use Mapping Utils to check their names if you need to use these.
 - They also come with a **Mouse Mode**, which appears after setting the Spawn Condition to Left/Right click, and allows you to spawn a specific entity (or any entities from a customizable list) at the mouse position. Optionally, entities can also be dragged around the screen.
+- It is also possible to spawn entities at random inside a specific area, and customize the randomness. In this mode, entities can have a tendency to group (cluster) or scatter, or maintain a minimum distance between each other (recommended) with a Grid Size. It is also possible to determine whether the chosen spots should be eligible as a valid spawn spot again or not.
+### Entity Spawn Areas
+Useful for the feature mentioned above: Any entity spawners that match the same color of a specific area (or group of areas) will spawn entities inside it. These areas have a collider, so they are compatible with entity movers and such. Get creative!
 ### Climbjump Controller
 Modifies the climbjump and wallboosting mechanics so they are more customizable, including stamina management, visuals, speed, and leniency.
 
@@ -168,9 +172,9 @@ It affects the entire room, even after death. Tilesets will go back to normal af
 ### Create Spawn Point Trigger
 Creates a new spawn point and immediately sets it. This spawn is created at the player position when the trigger was activated (e.g. when entering it). These special spawn points don't appear on debug map, but are saved even after reloading the map/game.
 ### Force Throw Trigger
-It forces the player to immediately throw the holdable, even before the grabbing animation finishes.
+It forces the player to immediately throw the holdable, even before the grabbing animation finishes. Supports flags and different trigger modes.
 ### Force Hiccup Trigger
-It forces the player to have a **hiccup** (like a minijump) when they enter/exit the trigger, stay inside (on a certain interval) or when the cassette beat changes.
+It forces the player to have a **hiccup** (like a minijump) when they enter/exit the trigger, stay inside (on a certain interval) or when the cassette beat changes. Supports flags.
 ### OOB Trigger
 The trigger variant of Bounded Refills. Allows the player to explore the physical space of others without transitioning, or be bounded (transition) to a certain screen.
 ### Kill If Not Grounded Trigger
@@ -179,18 +183,20 @@ If the player enters the trigger and they are not on the ground (or optionally, 
 Allows to change the Map/Room metadata. Most changes only have effect once the room reloads (read the tooltips).
 ### Detach Follower Trigger
 Detaches entities that follow the player like strawberries, keys, etc.
-### Selfie Trigger
-Displays an image. Pretty similar to Memos but relative to portraits and goes away with one button press. Can be interacted.
-### Restart Game Trigger
-Please don't use this unless you really want to annoy players.
-### Set Window Size Trigger
-It can fade from a direction and adjust the size of the game screen accordingly, or set it to fullscreen.
-### Reverse Depths Trigger
-It can reverse the depth of all entities including decals (e.g. a spinner would be 8500 instead of -8500), tiles (like White Blocks) or stylegrounds (their order).
-### Slider Fade Trigger
-Allows fading the value of a slider (float) from a value A to a value B depending on the position of the player.
+### Replace Entities Trigger
+Allows replacing all entities of one type into a different type. Contains a full list of vanilla entities as presets, but be careful with it. Supports flags and different trigger modes. This trigger can have nodes, representing the nodes of the new entity that will appear. The notes represent the relative distance towards their start position. For example, if the trigger is 16x16 pixels, and the node is exactly on the middle of the right side, it is equivalent to have the node 1 tile away from your entity, since the node is 1 tile to the right of the center of this trigger.
 ### Replace Speed With Stored Speed Trigger
 The first time the player enters the trigger, the speed will be stored. When entering again, the current speed will be replaced by the previously stored speed. Has an option to permanently store the first speed or updating every time it is entered, storing the direction or not, or adding both speeds instead of replacing it.
+### Restart Game Trigger
+This trigger can fully restart the game (please don't) or the current level. Be careful with this if you want to make serious gameplay, ensuring that it can't restart the level once per frame.
+### Reverse Depths Trigger
+It can reverse the depth of all entities including decals (e.g. a spinner would be 8500 instead of -8500), tiles (like White Blocks) or stylegrounds (their order).
+### Selfie Trigger
+Displays an image. Pretty similar to Memos but relative to portraits and goes away with one button press. Can be interacted.
+### Set Window Size Trigger
+It can fade from a direction and adjust the size of the game screen accordingly, or set it to fullscreen.
+### Slider Fade Trigger
+Allows fading the value of a slider (float) from a value A to a value B depending on the position of the player.
 ### Styleground Modifier Trigger
 Allows modification of a specific field of a parallax styleground (or group of stylegrounds) or link the value of the field to a Flag/Counter/Slider.
 Pair it with the Game Data Controller to make stylegrounds to be more transparent depending on your speed, be slowly tinted into a certain color, follow the player, face the same direction as you, etc.
