@@ -18,6 +18,7 @@ The following features are available:
 - By default, the player can shoot in 4 **directions**. You can choose whether diagonal shooting should be allowed too, or restrict it to only left/right.
 - The bullets have a customizable **lifetime** and **speed**. Both of them determine the maximum distance achieved before disappearing.
 - Using the gun can consume a **dash**, entirely replace the dash ability (regardless of inventory/variants), or synergize with dashes. A **custom keybind** is available under Mod Options > Kosei Helper.
+- It is possible to hold a button (gun machine mode) or shoot once per button press.
 
 # Interactions
 
@@ -53,3 +54,4 @@ The following interactions are supported. These interactions can be customized o
 Is the menu too overwhelming, or are you having trouble finding a weapon that feels good to use? Use the [Weapon Picker](https://koseidiamond.github.io/KoseiHelper/) to choose between several presets!
 
 You can directly copy a trigger from that page, then Ctrl+V in Lönn to paste your preset!
+(20/09/2025 notice: The picker is obsolete as it has old placements. It is a good reference, but new fields don't appear on these presets yet)
