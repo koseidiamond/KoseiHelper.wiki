@@ -43,12 +43,13 @@ Moves the position of the decal, linearly or with wind, and optionally colliding
 * `collideWithSolids` - Whether the decal should stop moving if it detects a solid in front of its path. **Default value**: false.
 * `offsetX`, `offsetY`, `width` and `height` - If `collideWithSolids` is true, this determines the collision for solid detection. **Default values**: 0, 0, 8, 8.
 * `moveWithWind` - Whether the decal should move with the wind. The final speed is the `xSpeed` and `ySpeed` multiplied by the wind. **Default value**: false.
+* `flipFlag` - Whether the direction should be reverted when a flag becomes true, allowing going back (or even cycles). **Default value**: false.
 
 <details>
   <summary>Examples</summary>
   <pre>
 
-  <koseihelper.moving ySpeed="1"/>
+  <koseihelper.moving xSpeed="1" flipFlag="goingLeft"/>
   <koseihelper.moving xSpeed="1" moveWithWind="true"/>
   <koseihelper.moving ySpeed="-1" collideWithSolids="true" width="16" height="16" offsetX="-8" offsetY="-8"/>
   </pre>
