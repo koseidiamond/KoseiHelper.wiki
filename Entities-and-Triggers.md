@@ -122,6 +122,9 @@ Additionally, it keeps track of the amount of berries collected in the current m
 
 ### Evil Holdable Controller
 Any holdables in the room will kill you after being holded for a certain time, or drain your stamina/dash, or optionally be auto-dropped if you run out of stamina.
+### Spawn To Flag Controller
+Sets a flag with the current coordinates when the room is loaded and unsets all other flags that share the same prefix.
+Useful to make things like having entities behave differently when a spawn point is changed in a multi-spawn room, and having them change only when the room is loaded (through transition or respawning) instead of changing during gameplay.
 ### Debug Map Controller
 Allows you to customize the Debug Map. It has color options for most things, the ability to hide keys/berries/spawns, remove the red blink, or prevent the players from using it based on a flag.
 ### Dash Limiter Controller
