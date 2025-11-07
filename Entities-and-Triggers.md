@@ -190,6 +190,7 @@ Detaches entities that follow the player like strawberries, keys, etc.
 Allows replacing all entities of one type into a different type. Contains a full list of vanilla entities as presets, but be careful with it. Supports flags and different trigger modes. This trigger can have nodes, representing the nodes of the new entity that will appear. The notes represent the relative distance towards their start position. For example, if the trigger is 16x16 pixels, and the node is exactly on the middle of the right side, it is equivalent to have the node 1 tile away from your entity, since the node is 1 tile to the right of the center of this trigger.
 ### Replace Speed With Stored Speed Trigger
 The first time the player enters the trigger, the speed will be stored. When entering again, the current speed will be replaced by the previously stored speed. Has an option to permanently store the first speed or updating every time it is entered, storing the direction or not, or adding both speeds instead of replacing it.
+There is also a separate trigger for only Storing Speed, which can then be used with this trigger.
 ### Restart Game Trigger
 This trigger can fully restart the game (please don't) or the current level. Be careful with this if you want to make serious gameplay, ensuring that it can't restart the level once per frame.
 ### Reverse Depths Trigger
