@@ -99,6 +99,12 @@ Refill that increases or decreases the counter `KoseiHelper_CounterRefill` when 
 ### FCS (Flag Counter Slider) Translator
 Global manager that automatically translates one variable into another, with options to reverse values or multiply them by a factor. It can also transform a series of flags into a single counter/slider (or a counter/slider into a flag + its value) by using a suffix.
 
+### Talk Component Customizator
+Allows full customization of talk components (interaction icons). The icons can be tinted, stretched, animated or even replaced by text. It can affect the closest entity with a talk component or all talk components in the room.
+
+### Set Flag Prefix On Spawn Controller
+Sets or unsets all flags that start with a given prefix when the room is reloaded. 
+
 ### Game Data Controller
 Automatically detects the following game variables and updates them as a flag (boolean), counter (integer) or slider (float):
 - Bloom level and Darkness level
