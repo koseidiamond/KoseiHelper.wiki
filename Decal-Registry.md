@@ -73,3 +73,49 @@ Creates a trail similar to the player's trail when dashing. Useful for decals th
   <koseihelper.trail duration="0.75" spawnInterval="0.15" color="ffffff22"/>
   </pre>
 </details>
+
+## Multi Flag Swap (koseihelper.multiflagSwap)
+
+Allows swapping the texture of a decal depending on multiple different flags.
+
+**Variables:**
+
+* `flagN` - The name of the flag (where N is a number) that will determine the `pathN` with the matching N, starting from 1. If multiple flags are enabled at the same time, the lowest numbers will take precedence (e.g. if flag2 and flag4 are enabled, the decal will use the texture of path2).
+* `pathN` - The path of the texture, relative to `decals/`. There should be a path specified for each flag.
+
+<details>
+  <summary>Examples</summary>
+  <pre><code>&lt;decal path="KoseiDiamond/myMap/someDefaultTexture"&gt;
+  &lt;koseihelper.multiflagSwap
+    flag1="highestPriorityFlag" path1="KoseiDiamond/myMap/oneDecal"
+    flag2="mediumPriorityFlag" path2="KoseiDiamond/myMap/anotherDecal"
+    flag3="lowestPriorityFlag" path3="KoseiDiamond/myMap/yetAnotherDecal" /&gt;
+&lt;/decal&gt;</code></pre>
+</details>
+
+## Counter Swap (koseihelper.counter)
+
+Allows swapping the texture of a decal depending on the value of a session counter.
+
+**Variables:**
+
+* `counter` - The name of the session counter.
+* `valueForPathN` - If the counter has exactly the value specified, the texture will swap to the `pathN` where N matches the number.
+* `pathN` - The path of the texture, relative to `decals/`, when the counter has exactly the value specified in `valueForPathN`. Note that these paths take precedence over greater/lesser "fallback" paths.
+* `greaterThan` - If the counter is not matching a specific value in other `valueForPathN` tags, and it's greater than the specified value, it will swap the texture to the path `pathGreaterThan`.
+* `pathGreaterThan` - The path of the texture, relative to `decals/`, when the counter is greater than the value specified in `greaterThan`.
+* `lessThan` - If the counter is not matching a specific value in other `valueForPathN` tags, and it's lesser than the specified value, it will swap the texture to the path `pathLessThan`.
+* `pathLessThan` - The path of the texture, relative to `decals/`, when the counter is less than the value specified in `lessThan`.
+
+<details>
+  <summary>Examples</summary>
+  <pre><code>&lt;decal path="KoseiDiamond/myMap/someDefaultTexture"&gt;
+  &lt;koseihelper.counter
+    counter="counterForDecal"
+    valueForPath1="2" path1="KoseiDiamond/myMap/something"
+    valueForPath2="4" path2="KoseiDiamond/myMap/anotherThing"
+    valueForPath3="8" path3="KoseiDiamond/myMap/yetAnotherThing"
+    greaterThan="15" pathGreaterThan="KoseiDiamond/myMap/fallbackIfGreater"
+    lessThan="0" pathLessThan="KoseiDiamond/myMap/fallbackIfNegative" /&gt;
+&lt;/decal&gt;</code></pre>
+</details>
