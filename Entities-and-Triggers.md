@@ -5,6 +5,7 @@
   * [Refills](#refills)
   * [Controllers](#controllers)
 * [Triggers](#triggers)
+* [Crossover Collab](#crossover-collab)
 * [Obsolete](#obsolete)
 
 # Entities
@@ -211,15 +212,56 @@ Allows fading the value of a slider (float) from a value A to a value B dependin
 Allows modification of a specific field of a parallax styleground (or group of stylegrounds) or link the value of the field to a Flag/Counter/Slider.
 Pair it with the Game Data Controller to make stylegrounds to be more transparent depending on your speed, be slowly tinted into a certain color, follow the player, face the same direction as you, etc.
 
+# Crossover Collab
+
+These are entities and triggers ported from Crossover Collab. They might have slightly different behavior or extra features that the original ones didn't.
+
+### Chest
+Interactable entity that gives a semi-random amount of coins (increasing a counter) and displays a message. It can require a flag to be opened and offers the option to give x2 the reward if another flag is set.
+
+### Map Controller
+Place one in a global room. Allows opening an HD image with a custom button press, and optionally show the player's location (if the flag `map_WaywardCompass` is set, or how many berries are in the current room (if the flag `map_CollectorsMap` is set). Supports progressively unlocking multiple stacked layers (unlocking each with the flags `map_LayerName`).
+
+### Compass Controller
+Displays the player location on the Map. You can place multiple Compasses per-room to be more precise with this location (the Compass closest to the player will be picked when the Map is opened).
+
+### Flute Controller
+Toggles the dreaming state (Enable/Disable Dream Blocks) aand optionally the first and second music layers too.
+
+### Return To Room Controller
+Allows going back to the specified room from the Pause Menu. You can choose where this option is named and located on the menu, if berries will be lost or if it should play a sound.
+
+### Water Droplet Spawner
+Spawns a pixel of liquid that falls down at a specified speed. You can choose how long between each spawn, the sounds they make, depth, color, etc.
+
+### Custom Bubble
+Shields from feathers but without the feather. They can be completely reskinned or tinted, along with other visual options. They can also optionally give freeze frames or coyote frames, be broken with a dash or touching them, restore dash/stamina or not, release from red boosters, or multiply your speed.
+
+### Shadow Cloak
+Permanent shadow dashing (invincible dashing) with a custom cooldown. Can optionally require a flag to work.
+
+### Balloon Trip Collectable
+Respritable collectables that increase (or multiply) a counter and play a sound. The hitbox is customizable too.
+
+### Move Block Crystal
+Refills that can break vanilla Move Blocks, redirect them, or activate them.
+*Note: Not compatible with Communal Helper's Connected Move Blocks.
+
+### Prevent Duck Trigger
+Disallows crouching.
+
+### Force Facing Direction
+Forces the player to always look in the direction they are travelling.
+*Tip: Useful for Aurora Helper's Geometry Dash crystals.
+
 # Obsolete
 
-These entities/triggers have been deprecated and their plugins are unavailable. You can copy them from the LoennPrivate folder into your Loenn folder if you really need to use them.
+These entities/triggers have been deprecated and their plugins are unavailable. You can copy them from the LoennPrivate folder into your Loenn folder if you really want to use them.
 
 ### Trigger Spinner
 "Spinners" that appear only after the player touches them and leaves the hitbox.
 They have the vanilla colors and can be attached to solids.
 *Note: FrostHelper spinners have a similar feature.
-
 
 ### Debug Map Controller
 This controller allows general customization of the debug map, like the grid lines or parts of rooms (like player spawns). Only one set of rooms can be specified, and only one of these controllers can be placed per map.
