@@ -93,7 +93,7 @@ Allows swapping the texture of a decal depending on multiple different flags.
 &lt;/decal&gt;</code></pre>
 </details>
 
-## Counter Swap (koseihelper.counter)
+## Counter Swap (koseihelper.counterSwap)
 
 Allows swapping the texture of a decal depending on the value of a session counter.
 
