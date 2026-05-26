@@ -219,6 +219,9 @@ These are entities and triggers ported from Crossover Collab. They might have sl
 ### Chest
 Interactable entity that gives a semi-random amount of coins (increasing a counter) and displays a message. It can require a flag to be opened and offers the option to give x2 the reward if another flag is set.
 
+### Ladder
+Climbable entity. You can customize the sprite and colors or you can make it invisible and place it on top of bg tiles/decals. The mechanic is very customizable and there's a lot of associated tech and movements that you can do with it.
+
 ### Map Controller
 Place one in a global room. Allows opening an HD image with a custom button press, and optionally show the player's location (if the flag `map_WaywardCompass` is set, or how many berries are in the current room (if the flag `map_CollectorsMap` is set). Supports progressively unlocking multiple stacked layers (unlocking each with the flags `map_LayerName`).
 
