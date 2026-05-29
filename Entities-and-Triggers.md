@@ -15,6 +15,9 @@ All entities that don't provide direct sprite/texture fields are customizable th
 
 ### Debug Renderer
 Allows you to display a custom shape/text/image on debug/hitboxes. Install CelesteTAS to be able to see debug/hitboxes.
+### Light Reactive Blocks
+Blocks that become visible and collidable depending on the darkness (light) level. They also ensure that the player can't get stuck inside, like Exit Blocks.
+You can try Light Triggers or combine with other darkness mechanics, like GameHelper's Flashlight.
 ### Flag Fake Berry
 Similar to Troll Berries, these can set a flag upon "collection" and can reappear instantly or on room reload.
 ### Special Flutterbird
