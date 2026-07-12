@@ -13,8 +13,10 @@ All entities that don't provide direct sprite/texture fields are customizable th
 
 ## Miscellaneous
 
-### Debug Renderer
-Allows you to display a custom shape/text/image on debug/hitboxes. Install CelesteTAS to be able to see debug/hitboxes.
+### Entity Tinter
+It can recolor any (most) entities specified. Works with entities that use sprites, images or tilesets, but not entities that are partially or totally drawn with code (like dream blocks, particles, outlines and such). It can be assigned to a session counter/slider or tint the entity under certain settings. Highly customizable.
+### Shape Renderer
+Allows you to display a custom shape/text/image, optionally only on debug (Install CelesteTAS to be able to see debug/hitboxes). Shapes range from lines, rectangles, ellipses, etc. They can be pixelated or in HQ.
 ### Conveyor
 VVVVVV-inspired conveyors that are 1 tile high and work similarly to Factory Helper conveyors, but for any specified entities and new attributes (custom speed, custom texture/sfx, flags to toggle the direction). They should be compatible with upside down gravity.
 ### Light Reactive Blocks
