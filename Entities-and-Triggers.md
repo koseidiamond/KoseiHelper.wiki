@@ -13,6 +13,10 @@ All entities that don't provide direct sprite/texture fields are customizable th
 
 ## Miscellaneous
 
+### Magical Ink mechanic
+With a Magical Ink Controller active, you can draw on-screen with your mouse and place solid rainbow paintstrokes. These paintstrokes can be destroyed with the Nemesis Gun, Oshiro or Badeline Boss attacks, or disappear with time.
+The amount of available ink will be displayed in the top-left corner and can be recovered through several means: natural regeneration, Magical Ink Collectables, shattering paintstrokes, or with a Magical Ink Trigger. The collectables are optionally capable of overflowing the ink bar once.
+
 ### Entity Tinter
 It can recolor any (most) entities specified. Works with entities that use sprites, images or tilesets, but not entities that are partially or totally drawn with code (like dream blocks, particles, outlines and such). It can be assigned to a session counter/slider or tint the entity under certain settings. Highly customizable.
 ### Shape Renderer
@@ -242,10 +246,10 @@ Toggles the dreaming state (Enable/Disable Dream Blocks) aand optionally the fir
 Allows going back to the specified room from the Pause Menu. You can choose where this option is named and located on the menu, if berries will be lost or if it should play a sound.
 
 ### Water Droplet Spawner
-Spawns a pixel of liquid that falls down at a specified speed. You can choose how long between each spawn, the sounds they make, depth, color, etc.
+Spawns a pixel of liquid that falls down at a specified speed. You can choose how long between each spawn, the sounds they make, depth, color, etc. Droplets can also be magical (rainbow) and give +1 ink.
 
 ### Custom Bubble
-Shields from feathers but without the feather. They can be completely reskinned or tinted, along with other visual options. They can also optionally give freeze frames or coyote frames, be broken with a dash or touching them, restore dash/stamina or not, release from red boosters, or multiply your speed.
+Shields from feathers but without the feather. They can be completely reskinned or tinted, along with other visual options. They can also optionally give freeze frames or coyote frames, be broken with a dash or touching them, restore dash/stamina or not, release from red boosters, or multiply your speed. Bubbles can also be magical (rainbow) and give +50 ink when popped.
 
 ### Shadow Cloak
 Permanent shadow dashing (invincible dashing) with a custom cooldown. Can optionally require a flag to work.
