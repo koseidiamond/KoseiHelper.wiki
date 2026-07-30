@@ -15,7 +15,7 @@ All entities that don't provide direct sprite/texture fields are customizable th
 
 ### Magical Ink mechanic
 With a Magical Ink Controller active, you can draw on-screen with your mouse and place solid rainbow paintstrokes. These paintstrokes can be destroyed with the Nemesis Gun, Oshiro or Badeline Boss attacks, or disappear with time.
-The amount of available ink will be displayed in the top-left corner and can be recovered through several means: natural regeneration, Magical Ink Collectables, shattering paintstrokes, or with a Magical Ink Trigger. The collectables are optionally capable of overflowing the ink bar once.
+The amount of available ink will be displayed in the top-left corner and can be recovered through several means: natural regeneration, Magical Ink Collectables, shattering paintstrokes, with a Magical Ink Trigger, shattering Custom Bubbles, or getting magical droplets. The collectables are optionally capable of overflowing the ink bar once.
 
 ### Entity Tinter
 It can recolor any (most) entities specified. Works with entities that use sprites, images or tilesets, but not entities that are partially or totally drawn with code (like dream blocks, particles, outlines and such). It can be assigned to a session counter/slider or tint the entity under certain settings. Highly customizable.
