@@ -21,6 +21,8 @@ It can resize the entities specified. Works better with entities that use sprite
 It can recolor any (most) entities specified. Works with entities that use sprites, images or tilesets, but not entities that are partially or totally drawn with code (like dream blocks, particles, outlines and such). It can be assigned to a session counter/slider or tint the entity under certain settings. Highly customizable.
 ### Shape Renderer
 Allows you to display a custom shape/text/image, optionally only on debug (Install CelesteTAS to be able to see debug/hitboxes). Shapes range from lines, rectangles, ellipses, etc. They can be pixelated or in HQ.
+### Custom Bird Tutorial
+Another customizable bird tutorial, but this one allows high customization of the UI bubble/box, including its colors. Note that these birds use flags instead of Bird Tutorial Triggers.
 ### Conveyor
 VVVVVV-inspired conveyors that are 1 tile high and work similarly to Factory Helper conveyors, but for any specified entities and new attributes (custom speed, custom texture/sfx, flags to toggle the direction). They should be compatible with upside down gravity.
 ### Light Reactive Blocks
