@@ -6,19 +6,15 @@
   * [Controllers](#controllers)
 * [Triggers](#triggers)
 * [Crossover Collab](#crossover-collab)
+* [Magic Ink](#magic-ink)
 * [Obsolete](#obsolete)
 
 # Entities
+
 All entities that don't provide direct sprite/texture fields are customizable through Sprites.xml. Feel free to change the animations as you need. You can copy the sprite tags and paste them into your own Sprites.xml. Make sure your path is unique.
 
 ## Miscellaneous
 
-### Magical Ink mechanic
-With a Magical Ink Controller active, you can draw on-screen with your mouse and place solid rainbow paintstrokes. These paintstrokes can be destroyed with the Nemesis Gun, Oshiro or Badeline Boss attacks, or disappear with time.
-
-The amount of available ink will be displayed in the top-left corner and can be recovered through several means: natural regeneration, Magical Ink Collectables, shattering paintstrokes, with a Magical Ink Trigger, shattering Custom Bubbles, or getting magical droplets. The collectables are optionally capable of overflowing the ink bar once. Being too close to a Dark Mary will also drain your ink.
-
-Additionally, Magic Prevention areas disallow you to paint inside them.
 ### Entity Resizer
 It can resize the entities specified. Works better with entities that use sprites/images, and does not work with tileset-based entities. Some entities have colliders that are not properly resized either, but at least the vanilla entities from the default list should work. It can be assigned to a session counter/slider or resize the entity under certain settings. Very customizable.
 ### Entity Tinter
@@ -273,6 +269,36 @@ Disallows crouching.
 ### Force Facing Direction
 Forces the player to always look in the direction they are travelling.
 *Tip: Useful for Aurora Helper's Geometry Dash crystals.
+
+# Magic Ink
+
+Mechanic that allows painting magical ink on-screen with your mouse. Several entities can also spawn ink. This mechanic is enabled by placing the controller. Magical Ink is CelesteNet-compatible.
+
+### Magical Ink Controller
+With a Magical Ink Controller active, you can draw on-screen with your mouse and place solid rainbow paintstrokes. These paintstrokes can be destroyed with the Nemesis Gun, Oshiro or Badeline Boss attacks, or disappear with time. You can also customize how thick the paintstrokes should be and whether the player should die if they run out of ink (useful as a health system).
+
+The amount of available ink will be displayed in the top-left corner or above the player (customizable under Mod Options > Kosei Helper). Ink can be recovered through several means: natural regeneration, Magical Ink Collectables, shattering paintstrokes (e.g. with the Gun), with a Magical Ink Trigger, shattering Custom Bubbles, or getting magical droplets.
+Being too close to a Dark Mary will also drain your ink.
+
+### Magic Ink Collectable
+
+Collectables restore ink and they are optionally capable of overflowing the ink bar once. They come with two presets, one for each use case.
+
+### Magic Booster
+
+They work functionally the same as a Red Booster, but leaving a magic trail behind.
+
+### Magic Ink Box
+
+These boxes can be pushed away with a dash and leave a magic trail behind. Optionally, they have a health system (shown with a glyph) and will break after they take enough hits.
+
+### Magic Prevention Area
+
+They disallow you to paint inside them. This includes magical entities. These areas can optionally drain your ink while you're inside.
+
+### Magic Ink Trigger
+
+These triggers can add or substract a certain amount on ink when you enter/exit or while you're inside. They are flag-compatible.
 
 # Obsolete
 
