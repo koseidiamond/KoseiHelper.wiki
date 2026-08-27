@@ -9,6 +9,8 @@ Settings can also be reset to the default ones from the Overworld menu.
 
 _Fun fact! You can shoot any entities by combining the gun with an [Entity Spawner](#entity-spawners) and an Attach Container from Eevee Helper (example in the [Weapon picker](#weapon-picker) below)._
 
+The Nemesis Gun is CelesteNet-compatible. Players can shoot you and kill you if you have the option enabled _(Mod Options > Kosei Helper > Gun Interactions > Can Kill Player)_.
+
 # Settings
 
 The following features are available:
